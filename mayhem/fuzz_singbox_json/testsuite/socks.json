@@ -1,0 +1,1 @@
+{"outbounds": [{"type": "socks", "tag": "s1", "server": "127.0.0.1", "server_port": 1080}]}

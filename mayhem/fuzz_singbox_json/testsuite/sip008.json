@@ -1,0 +1,2 @@
+{"version":1,"servers":[{"id":"1","server":"10.0.0.1","server_port":8389,"password":"pw","method":"chacha20-ietf-poly1305","remarks":"sip","plugin":"obfs-local","plugin_opts":"obfs=http;obfs-host=a.com"},
+ {"server":"10.0.0.2","server_port":8390,"password":"pw2","method":"aes-128-gcm","remarks":"two"}],"bytes_used":1,"bytes_remaining":2}

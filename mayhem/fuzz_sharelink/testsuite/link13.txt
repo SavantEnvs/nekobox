@@ -1,0 +1,1 @@
+ssh://root@example.invalid:22?password=pw&private_key=k#ssh

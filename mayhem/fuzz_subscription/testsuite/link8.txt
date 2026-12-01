@@ -1,0 +1,1 @@
+tuic://synthetic-user:marker:0%3Ftail@[2001:db8::1]:8443?congestion_control=bbr&udp_relay_mode=native#marker:0?tail

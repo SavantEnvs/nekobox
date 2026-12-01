@@ -1,0 +1,1 @@
+vless://fixture@example.invalid:443?security=tls&type=xhttp&extra=%7B%22headers%22%3A%7B%22X-Test%22%3A%22a%2Bb%2525%26%3F%22%7D%2C%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%7D

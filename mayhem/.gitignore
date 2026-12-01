@@ -1,0 +1,3 @@
+# Build tree of mayhem/build.sh (objects, generated thrift/moc code, binaries).
+/build/
+/out/

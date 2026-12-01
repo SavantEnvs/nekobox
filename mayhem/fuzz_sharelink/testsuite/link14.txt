@@ -1,0 +1,1 @@
+wg://example.invalid:51820?private_key=cGFzc3dvcmRwYXNzd29yZHBhc3N3b3JkcGFzc3dvcmQ%3D&public_key=cHVibGljcHVibGljcHVibGljcHVibGljcHVibGljMTI%3D&local_address=10.0.0.2%2F32&mtu=1420#wg

@@ -1,0 +1,61 @@
+proxies:
+  - name: cl1
+    type: trojan
+    server: 5.6.7.8
+    port: 443
+    password: pw
+    sni: s.example
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: h.example
+  - name: cl2
+    type: ss
+    server: 9.9.9.9
+    port: 1234
+    cipher: aes-128-gcm
+    password: x
+    plugin: obfs
+    plugin-opts:
+      mode: http
+  - name: cl3
+    type: vless
+    server: 1.2.3.4
+    port: 443
+    uuid: 00000000-0000-4000-8000-000000000001
+    network: xhttp
+    tls: true
+    servername: a.example
+    reality-opts:
+      public-key: abc
+      short-id: "01"
+    xhttp-opts:
+      path: /x
+      mode: auto
+    ech-opts:
+      enable: true
+      config: AEX+DQBB
+  - name: cl4
+    type: hysteria2
+    server: 1.2.3.4
+    port: 443
+    password: p
+    ports: 1000-2000
+  - name: cl5
+    type: vmess
+    server: 1.2.3.4
+    port: 443
+    uuid: 00000000-0000-4000-8000-000000000001
+    alterId: 0
+    cipher: auto
+    network: grpc
+    grpc-opts:
+      grpc-service-name: svc
+  - name: cl6
+    type: wireguard
+    server: 1.2.3.4
+    port: 51820
+    ip: 10.0.0.2
+    private-key: cGFzc3dvcmRwYXNzd29yZHBhc3N3b3JkcGFzc3dvcmQ=
+    public-key: cHVibGljcHVibGljcHVibGljcHVibGljcHVibGljMTI=

@@ -1,0 +1,1 @@
+naive+https://user:pass@example.invalid:443?padding=1#nv

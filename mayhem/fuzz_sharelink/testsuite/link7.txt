@@ -1,0 +1,1 @@
+hysteria://example.invalid:8443?auth=synthetic-auth&upmbps=10&downmbps=10&protocol=udp

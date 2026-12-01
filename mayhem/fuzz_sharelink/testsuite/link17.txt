@@ -1,0 +1,1 @@
+tailscale://example.invalid?auth_key=tskey%2Babc&hostname=h#ts

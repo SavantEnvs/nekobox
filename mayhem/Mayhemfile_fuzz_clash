@@ -1,0 +1,11 @@
+project: savantenvs/nekobox
+target: fuzz_clash
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_clash/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_clash
+    libfuzzer: true
+    timeout: 10

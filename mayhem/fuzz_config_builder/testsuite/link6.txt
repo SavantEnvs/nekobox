@@ -1,0 +1,1 @@
+hysteria2://synthetic-auth@example.invalid:443?mport=443,8443-8445&sni=sni.invalid&obfs=salamander&obfs-password=x#hy2

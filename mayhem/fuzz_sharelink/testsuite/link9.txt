@@ -1,0 +1,1 @@
+ss://2022-blake3-aes-128-gcm:fixture@example.invalid:443?plugin=obfs-local%3Bobfs%3Dhttp#ss2022

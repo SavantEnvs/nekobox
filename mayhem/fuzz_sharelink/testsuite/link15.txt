@@ -1,0 +1,1 @@
+anytls://pw@example.invalid:443?sni=a.invalid#at

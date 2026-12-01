@@ -1,0 +1,1 @@
+trojan://secret@example.org:8443?security=tls&sni=sni.example.org#tr

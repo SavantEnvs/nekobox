@@ -1,0 +1,11 @@
+project: savantenvs/nekobox
+target: fuzz_singbox_json
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_singbox_json/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_singbox_json
+    libfuzzer: true
+    timeout: 10
